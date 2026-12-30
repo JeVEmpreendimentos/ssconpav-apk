@@ -114,7 +114,7 @@ jobs:
           v = json.load(open('versao.json'))
           v['apkVersionCode'] = int("${{ steps.codigo.outputs.codigo }}")
           v['apkVersionName'] = "${{ steps.ver.outputs.tela }}"
-          v['apkUrl'] = "https://ssconpavbkp-boop.github.io/ssconpav-apk/SSCONPAV-Campo.apk"
+          v['apkUrl'] = "https://jevempreendimentos.github.io/ssconpav-apk/SSCONPAV-Campo.apk"
           json.dump(v, open('versao.json','w'), indent=2, ensure_ascii=False)
           PY
           }
