@@ -35,7 +35,7 @@ import java.util.concurrent.Executors;
  */
 public class AndroidTeste {
     private static final String TAG = "AndroidTeste";
-    private static final String CANAL = "https://ssconpavbkp-boop.github.io/ssconpav-apk/";
+    private static final String CANAL = "https://jevempreendimentos.github.io/ssconpav-apk/";
 
     private final MainActivity activity;
     private final WebView webView;
