@@ -2,7 +2,7 @@
 
 App de campo da SSCONPAV Construtora — base do Funchal-Mobile, com tela inicial em ícones (estilo celular) e dock inferior.
 
-- `index.html` — o app inteiro. Publicado em GitHub Pages: `https://ssconpavbkp-boop.github.io/ssconpav-apk/`
+- `index.html` — o app inteiro. Publicado em GitHub Pages: `https://jevempreendimentos.github.io/ssconpav-apk/`
 - `versao.json` — versão publicada; o app compara `appVersion` com a sua `APP_VERSION` e avisa quando há uma nova.
 - `icon-192.png` / `icon-512.png` — ícones para a casca Android (APK) e atalho na tela inicial.
 
